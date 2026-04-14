@@ -1,0 +1,150 @@
+/* ======================
+   General Body Styling
+   ====================== */
+body {
+    font-family: Georgia, serif;       /* custom font */
+    background-image: url("myphoto.jpg");  /* your background photo */
+    background-size: cover;            /* fill the screen */
+    background-position: center;       /* center it */
+    background-repeat: no-repeat;      /* no tiling */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;               
+    text-align: center;    
+    font-family: sans-serif;   
+    font-weight: 100;    
+    background: #c4c4c4;
+    background: linear-gradient(180deg,rgba(196, 196, 196, 1) 1%, rgba(120, 120, 120, 1) 100%);
+    min-height:100vh;
+}
+
+p {
+    text-align: left;
+}
+
+/* ======================
+   Header Styling
+   ====================== */
+h1 {
+    color: black;
+    margin: 20px;
+    font-weight: 100;   
+    font-size:50px;
+}
+
+h2 {
+    color: black;
+    margin: 10px;
+    font-weight: 100;  
+    font-size:25px;
+}
+
+#links{
+    /* width:200px; */
+    /* background-color: grey; */
+    padding:20px;
+    text-align: left;
+    font-size:25px;
+    border-radius: 10px;
+}
+
+#links a{
+    display:block;
+    color:white;
+}
+
+.selected{
+    color:black !important;
+    /* font-size:100px; */
+}
+
+.contact-form{
+    /* background-color:lightgrey; */
+    padding:20px;
+    max-width:400px;
+    margin:auto;
+}
+
+.contact-form p{
+    align-items: center;
+}
+
+.contact-form *{
+    margin-top:10px;
+    display:block;
+    text-align: left;
+    width:100%;
+}
+.contact-form button{
+    font-size:25px;
+    width:100px;
+    margin:10px;
+    margin-left:auto;
+    margin-right:auto;
+    text-align:center;
+
+}
+
+.contact-form #message{
+    min-height:100px;
+}
+
+/* ======================
+   Bio Section
+   ====================== */
+#bio {
+    background-color: rgba(255, 255, 255, 0.9);  /* slightly transparent white */
+    padding: 20px;
+    padding-top: 0px;
+    padding-bottom: 0px;
+    margin: 20px;
+    width: 60%;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    font-size:30px;
+}
+
+/* ======================
+   Image Gallery
+   ====================== */
+/* Gallery container: flexbox for side by side */
+/* Gallery container: flexbox for side by side */
+.gallery {
+    display: flex;              /* enables flexbox */
+    justify-content: center;    /* center images horizontally */
+    align-items: center;        /* align vertically */
+    gap: 20px;                  /* space between images */
+    flex-wrap: wrap;            /* allows wrapping on small screens */
+    margin-bottom: 30px;
+}
+
+/* Images inside gallery */
+.gallery img {
+    /* width: 250px; */
+    width:90%;
+    max-width:500px;
+    border: 3px solid black;
+    padding: 5px;
+    border-radius: 10px;
+    transition: all 0.3s; /* smooth hover */
+}
+
+.gallery img:hover {
+    /* transform: scale(1.1); */
+    /* padding:0px; */
+    border: 3px solid rgba(0, 0, 0, 0);
+}
+
+
+/* ======================
+   Footer (Optional)
+   ====================== */
+footer {
+    background-color: rgba(0,0,0,0.6);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}

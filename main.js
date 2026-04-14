@@ -1,0 +1,2 @@
+// setInterval(()=>document.querySelectorAll("*").forEach(e=>(e.style.transition="background-color 0.8s ease",e.style.backgroundColor=`hsl(${Math.random()*360},70%,80%)`)),1000);
+console.log("hello world");
